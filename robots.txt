@@ -12,4 +12,4 @@ Disallow: /
 User-agent: DotBot
 Disallow: /
 
-Sitemap: https://kitchen-renovations-gold-coast-6e8b9eec611642187325367520912.surge.sh/sitemap.xml
+Sitemap: https://sites-e470-2.web.app/kitchen-renovations-gold-coast-6e8b9eec611642187325367520912/sitemap.xml
